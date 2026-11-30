@@ -2,6 +2,18 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+      "title": "Elevated errors in ChatGPT",
+      "summary": "We’ve applied a mitigation, and error rates for ChatGPT conversations have decreased. We’re monitoring the affected services to confirm recovery.",
+      "source_url": "https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+      "updated_at": "2026-11-30T21:11:08Z",
+      "topics": [
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "monitoring"
+    },
+    {
       "id": "incident-01M8PEZ6ST0071XMVZ4067FTR0",
       "title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
       "summary": "All impacted services have now fully recovered.",
