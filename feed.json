@@ -2,6 +2,20 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M8PEZ6ST0071XMVZ4067FTR0",
+      "title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
+      "summary": "All impacted services have now fully recovered.",
+      "source_url": "https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0",
+      "updated_at": "2026-11-30T14:50:30Z",
+      "topics": [
+        "work",
+        "codex",
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "resolved"
+    },
+    {
       "id": "incident-01M89RGC3STKK2MT53TXHFMY4H",
       "title": "Elevated errors with Codex GitHub reviews and pull request merges",
       "summary": "The GitHub service disruption has been resolved. Codex automated GitHub pull request reviews and merges are operating normally",
