@@ -2,6 +2,18 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M8R1HB3Z8JBC95KCZCD4DBJA",
+      "title": "Errors viewing API usage",
+      "summary": "We’ve resolved the errors affecting the API usage dashboard and Organization Usage API for date ranges that include December 1 (UTC). We’re continuing to verify usage data for some affected organizations.",
+      "source_url": "https://status.openai.com/incidents/01M8R1HB3Z8JBC95KCZCD4DBJA",
+      "updated_at": "2026-12-01T06:20:11Z",
+      "topics": [
+        "api"
+      ],
+      "kind": "incident",
+      "status": "resolved"
+    },
+    {
       "id": "incident-01M8Q3A3E2TK4QGQPWT2TBS7YZ",
       "title": "Elevated errors in ChatGPT",
       "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
