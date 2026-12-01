@@ -3,16 +3,18 @@
   "events": [
     {
       "id": "incident-01M8SCPQM8AA90GBT7FDYV7M0Q",
-      "title": "Degarded performance with Dots and Chat",
-      "summary": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "title": "Degraded performance with Dots and Chat",
+      "summary": "OpenAI meldet die Störung als behoben. Betroffen waren ChatGPT-Unterhaltungen, Codex in der Desktop-App und Dots; alle betroffenen Dienste arbeiten laut Statusseite wieder normal.",
       "source_url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
-      "updated_at": "2026-12-01T18:22:49Z",
+      "updated_at": "2026-12-01T19:03:00Z",
       "topics": [
+        "chatgpt",
+        "codex",
         "work",
-        "chatgpt"
+        "windows"
       ],
       "kind": "incident",
-      "status": "monitoring"
+      "status": "resolved"
     },
     {
       "id": "incident-01M8S0Z6V5Y4DN225ZCHTWNE3Z",
