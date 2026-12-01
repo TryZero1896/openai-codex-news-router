@@ -2,6 +2,19 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M8SCPQM8AA90GBT7FDYV7M0Q",
+      "title": "Degarded performance with Dots and Chat",
+      "summary": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "source_url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
+      "updated_at": "2026-12-01T18:22:49Z",
+      "topics": [
+        "work",
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "monitoring"
+    },
+    {
       "id": "incident-01M8S0Z6V5Y4DN225ZCHTWNE3Z",
       "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
       "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
