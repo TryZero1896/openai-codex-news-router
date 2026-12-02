@@ -2,16 +2,29 @@
   "schema": 1,
   "events": [
     {
+      "id": "codex-rust-v0.173.0",
+      "title": "0.173.0",
+      "summary": "## New Features\n\n- Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637)\n- Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and `\\widetilde` over a single character. (#62550, #62554, #62577)\n- Codex shares MCP connections by default and supports older local servers that require `initialize` as their first request. (#62552)\n- Supported synchronous command and MCP tool hooks can set `onFailure` to `block`. A failed `PreToolUse` check then prevents the tool from running. (#62831)\n- Administrators can block both scheduled and manual daemon updates by setting `features.daemon_updates = false` in managed `requirements.toml` or local MDM policy. (#62690)\n- Codex automatically discovers OAuth endpoints published by a config server when `config_server.oauth` is omitted. (#62824)\n\n## Bug Fixes\n\n- Open sidebar previews refresh when files change on disk, even when a",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "updated_at": "2026-12-02T02:16:28Z",
+      "topics": [
+        "codex",
+        "windows"
+      ],
+      "kind": "release",
+      "status": "published"
+    },
+    {
       "id": "incident-01M8T24AK7PJH9Z9TBXH58SY6X",
       "title": "Elevated errors with ChatGPT conversations",
-      "summary": "We’ve applied a mitigation to help this issue; some errors may continue to occur. We are monitoring the issue and will continue to update.",
+      "summary": "All affected services are operating normally again.",
       "source_url": "https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X",
-      "updated_at": "2026-12-02T00:43:42Z",
+      "updated_at": "2026-12-02T01:38:43Z",
       "topics": [
         "chatgpt"
       ],
       "kind": "incident",
-      "status": "monitoring"
+      "status": "resolved"
     },
     {
       "id": "incident-01M8SCPQM8AA90GBT7FDYV7M0Q",
