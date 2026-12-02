@@ -2,6 +2,18 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M8T24AK7PJH9Z9TBXH58SY6X",
+      "title": "Elevated errors with ChatGPT conversations",
+      "summary": "We’ve applied a mitigation to help this issue; some errors may continue to occur. We are monitoring the issue and will continue to update.",
+      "source_url": "https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X",
+      "updated_at": "2026-12-02T00:43:42Z",
+      "topics": [
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "monitoring"
+    },
+    {
       "id": "incident-01M8SCPQM8AA90GBT7FDYV7M0Q",
       "title": "Degraded performance with Dots and Chat",
       "summary": "A fix has been deployed and all affected services are operating normally again.",
