@@ -2,6 +2,19 @@
   "schema": 1,
   "events": [
     {
+      "id": "codex-rust-v0.174.0",
+      "title": "0.174.0",
+      "summary": "## New Features\n\n- Start a Cloud chat with `codex --cloud`, or reopen one with `codex resume --cloud`. Use `--env <ENV_ID>` to choose an environment for a new chat. The terminal also remembers the environment you select for each project. (#65063, #65033)\n- Browse local and connected Cloud tasks together in the Agent Command Center. With `features.tui_workspace` enabled, you can dock and resize the task list beside a full-screen conversation on wide terminals. (#64930, #62986, #62990)\n- Review `/diff` beside your chat and open file citations with the entire cited line range highlighted. Supported terminals also preview local Markdown images directly in replies. (#64258, #64211, #64254)\n- Choose Auto, Concise, Detailed, or None for reasoning summaries in new chats under **Sessions** in `/config`. OpenAI models default to Auto in the terminal. (#62904, #62905)\n- Terminal sign-in now offers guided setup for Google Cloud Vertex AI and custom gateways by default. Compatible HTTPS gateways ca",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "updated_at": "2026-12-04T02:05:06Z",
+      "topics": [
+        "codex",
+        "windows"
+      ],
+      "kind": "release",
+      "status": "published"
+    },
+    {
       "id": "codex-rust-v0.173.0",
       "title": "0.173.0",
       "summary": "## New Features\n\n- Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637)\n- Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and `\\widetilde` over a single character. (#62550, #62554, #62577)\n- Codex shares MCP connections by default and supports older local servers that require `initialize` as their first request. (#62552)\n- Supported synchronous command and MCP tool hooks can set `onFailure` to `block`. A failed `PreToolUse` check then prevents the tool from running. (#62831)\n- Administrators can block both scheduled and manual daemon updates by setting `features.daemon_updates = false` in managed `requirements.toml` or local MDM policy. (#62690)\n- Codex automatically discovers OAuth endpoints published by a config server when `config_server.oauth` is omitted. (#62824)\n\n## Bug Fixes\n\n- Open sidebar previews refresh when files change on disk, even when a",
