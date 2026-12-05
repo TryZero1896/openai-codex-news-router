@@ -4,15 +4,15 @@
     {
       "id": "incident-01M91KSA0G2CSC3N9HSRBXSWJC",
       "title": "Elevated error rates in the Agents API",
-      "summary": "We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.",
+      "summary": "All affected services are operating normally again as of 4:30 PM PST 12/4. We’re sorry for the disruption, and we appreciate your patience.",
       "source_url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
-      "updated_at": "2026-12-05T00:29:23Z",
+      "updated_at": "2026-12-05T19:20:24Z",
       "topics": [
         "work",
         "api"
       ],
       "kind": "incident",
-      "status": "monitoring"
+      "status": "resolved"
     },
     {
       "id": "incident-01M917EE0Y1DMFPWYC5PNV4KP1",
