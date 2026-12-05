@@ -2,6 +2,19 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M91KSA0G2CSC3N9HSRBXSWJC",
+      "title": "Elevated error rates in the Agents API",
+      "summary": "We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.",
+      "source_url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
+      "updated_at": "2026-12-05T00:29:23Z",
+      "topics": [
+        "work",
+        "api"
+      ],
+      "kind": "incident",
+      "status": "monitoring"
+    },
+    {
       "id": "incident-01M917EE0Y1DMFPWYC5PNV4KP1",
       "title": "Intermittent errors starting and resuming Codex Cloud tasks",
       "summary": "Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.",
