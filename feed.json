@@ -2,6 +2,18 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M9771AXPCZWVY3RR7NRE11N6",
+      "title": "Elevated errors with ChatGPT conversations",
+      "summary": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "source_url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+      "updated_at": "2026-12-07T03:01:35Z",
+      "topics": [
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "monitoring"
+    },
+    {
       "id": "incident-01M94FTRJS73YW2AP7XEB4WSES",
       "title": "Delayed sign-in verification in ChatGPT",
       "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
