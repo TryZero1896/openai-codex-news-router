@@ -2,6 +2,18 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M9A77Y1ESXC8R0B0SV7Q3M8F",
+      "title": "Elevated errors with ChatGPT conversations",
+      "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+      "source_url": "https://status.openai.com/incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
+      "updated_at": "2026-12-08T07:04:31Z",
+      "topics": [
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "resolved"
+    },
+    {
       "id": "incident-01M917EE0Y1DMFPWYC5PNV4KP1",
       "title": "Intermittent errors starting and resuming Codex Cloud tasks",
       "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
