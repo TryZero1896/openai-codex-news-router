@@ -2,6 +2,45 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M9HNXJMJS7GX6CTBV93TCCWH",
+      "title": "Elevated errors with Codex and ChatGPT conversations",
+      "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+      "source_url": "https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH",
+      "updated_at": "2026-12-11T06:27:21Z",
+      "topics": [
+        "codex",
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "resolved"
+    },
+    {
+      "id": "codex-rust-v0.177.1",
+      "title": "0.177.1",
+      "summary": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1\n\n\n\n",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "updated_at": "2026-12-11T05:52:49Z",
+      "topics": [
+        "codex",
+        "windows"
+      ],
+      "kind": "release",
+      "status": "published"
+    },
+    {
+      "id": "codex-rust-v0.176.1",
+      "title": "0.176.1",
+      "summary": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.176.0...rust-v0.176.1\n\n\n\n",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+      "updated_at": "2026-12-11T04:46:14Z",
+      "topics": [
+        "codex",
+        "windows"
+      ],
+      "kind": "release",
+      "status": "published"
+    },
+    {
       "id": "codex-rust-v0.177.0",
       "title": "0.177.0",
       "summary": "## New Features\n\n- Search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. (#66558, #66567, #66589)\n- Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (#66555, #66565, #66586, #66599)\n- Use numeric counts such as `3w` and `2dd` in Vim mode, alongside new `P`, `X`, and `S` bindings. (#66562, #66588)\n- View automation review cards and task statuses in Dot conversations. (#66536)\n- Export OpenTelemetry signals through your managed gateway using existing credentials. (#66513)\n\n## Bug Fixes\n\n- Ensure steering messages sent during automatic compaction reach the next model request. (#66531)\n- Preserve plugin mentions when recalling, editing, and resubmitting prompts. (#66559)\n- Allow five minutes for loading project instructions, preventing premature timeouts on slow environments. (#66604)\n- Prevent hook-controlled shell and patch arguments from leaking into model metadata. (#66517)\n- Prese",
