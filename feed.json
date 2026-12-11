@@ -2,6 +2,19 @@
   "schema": 1,
   "events": [
     {
+      "id": "codex-rust-v0.177.0",
+      "title": "0.177.0",
+      "summary": "## New Features\n\n- Search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. (#66558, #66567, #66589)\n- Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (#66555, #66565, #66586, #66599)\n- Use numeric counts such as `3w` and `2dd` in Vim mode, alongside new `P`, `X`, and `S` bindings. (#66562, #66588)\n- View automation review cards and task statuses in Dot conversations. (#66536)\n- Export OpenTelemetry signals through your managed gateway using existing credentials. (#66513)\n\n## Bug Fixes\n\n- Ensure steering messages sent during automatic compaction reach the next model request. (#66531)\n- Preserve plugin mentions when recalling, editing, and resubmitting prompts. (#66559)\n- Allow five minutes for loading project instructions, preventing premature timeouts on slow environments. (#66604)\n- Prevent hook-controlled shell and patch arguments from leaking into model metadata. (#66517)\n- Prese",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "updated_at": "2026-12-11T00:32:06Z",
+      "topics": [
+        "codex",
+        "windows"
+      ],
+      "kind": "release",
+      "status": "published"
+    },
+    {
       "id": "incident-01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
       "title": "Elevated errors with ChatGPT web and Codex Web",
       "summary": "The issue affecting ChatGPT and Codex Web is resolved. Error rates have returned to normal across the affected services. We’re sorry for the disruption.",
