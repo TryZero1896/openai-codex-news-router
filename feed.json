@@ -4,15 +4,15 @@
     {
       "id": "incident-01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
       "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
-      "summary": "We are investigating conversation failures affecting some ChatGPT users on Business, Education and Team plans, with errors also reported in Work.",
+      "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
       "source_url": "https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
-      "updated_at": "2026-12-11T12:19:44Z",
+      "updated_at": "2026-12-11T13:01:59Z",
       "topics": [
         "work",
         "chatgpt"
       ],
       "kind": "incident",
-      "status": "active"
+      "status": "resolved"
     },
     {
       "id": "incident-01M9HNXJMJS7GX6CTBV93TCCWH",
