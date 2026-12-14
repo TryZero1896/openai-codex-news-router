@@ -4,15 +4,15 @@
     {
       "id": "incident-01M9RNR3B60NGC52DM88NQ673R",
       "title": "Elevated error rates in ChatGPT, Codex",
-      "summary": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
       "source_url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R",
-      "updated_at": "2026-12-14T14:31:39Z",
+      "updated_at": "2026-12-14T17:27:34Z",
       "topics": [
         "codex",
         "chatgpt"
       ],
       "kind": "incident",
-      "status": "monitoring"
+      "status": "resolved"
     },
     {
       "id": "codex-rust-v0.177.4",
