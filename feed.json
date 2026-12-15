@@ -4,14 +4,14 @@
     {
       "id": "incident-01M9WHGEF3X6GW7EP189WBZ7A3",
       "title": "Elevated errors with Responses API background mode",
-      "summary": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
       "source_url": "https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3",
-      "updated_at": "2026-12-15T10:52:01Z",
+      "updated_at": "2026-12-15T13:48:25Z",
       "topics": [
         "api"
       ],
       "kind": "incident",
-      "status": "monitoring"
+      "status": "resolved"
     },
     {
       "id": "incident-01M9VJT5YX934SDTK57YZT3N62",
