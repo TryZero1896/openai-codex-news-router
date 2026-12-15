@@ -2,6 +2,18 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M9XP3AVEKE64AMNNWTR9T4TC",
+      "title": "Some private plugin skills may not load in ChatGPT",
+      "summary": "We are aware of an issue that may prevent ChatGPT from loading instructions for some private plugin skills, even when they appear installed. We have identified the root cause and are rolling out a fix. We will provide another update as the rollout progresses.",
+      "source_url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
+      "updated_at": "2026-12-15T20:25:28Z",
+      "topics": [
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "active"
+    },
+    {
       "id": "incident-01M9WHGEF3X6GW7EP189WBZ7A3",
       "title": "Elevated errors with Responses API background mode",
       "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
