@@ -2,17 +2,29 @@
   "schema": 1,
   "events": [
     {
-      "id": "incident-01M9VE1PE09RNXST33PT0ZTXPT",
-      "title": "Delays opening and sharing files in ChatGPT",
-      "summary": "We’ve identified an issue delaying access to some uploaded files in ChatGPT, including attachments in Pages and files in shared conversations. Affected files may remain in a processing state or be temporarily unavailable to open or share after upload. We’re working to reduce processing delays and restore access to affected files.",
-      "source_url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT",
-      "updated_at": "2026-12-14T23:26:17Z",
+      "id": "incident-01M9VJT5YX934SDTK57YZT3N62",
+      "title": "Elevated error rates across ChatGPT, Codex",
+      "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+      "source_url": "https://status.openai.com/incidents/01M9VJT5YX934SDTK57YZT3N62",
+      "updated_at": "2026-12-15T01:43:59Z",
       "topics": [
-        "work",
+        "codex",
         "chatgpt"
       ],
       "kind": "incident",
-      "status": "active"
+      "status": "resolved"
+    },
+    {
+      "id": "incident-01M9VE1PE09RNXST33PT0ZTXPT",
+      "title": "Delays opening and sharing files in ChatGPT",
+      "summary": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "source_url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT",
+      "updated_at": "2026-12-15T01:35:11Z",
+      "topics": [
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "monitoring"
     },
     {
       "id": "incident-01M9VARJQ2DT0ARA9MM5PCSP4H",
