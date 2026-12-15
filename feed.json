@@ -2,6 +2,32 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M9VE1PE09RNXST33PT0ZTXPT",
+      "title": "Delays opening and sharing files in ChatGPT",
+      "summary": "We’ve identified an issue delaying access to some uploaded files in ChatGPT, including attachments in Pages and files in shared conversations. Affected files may remain in a processing state or be temporarily unavailable to open or share after upload. We’re working to reduce processing delays and restore access to affected files.",
+      "source_url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT",
+      "updated_at": "2026-12-14T23:26:17Z",
+      "topics": [
+        "work",
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "active"
+    },
+    {
+      "id": "incident-01M9VARJQ2DT0ARA9MM5PCSP4H",
+      "title": "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
+      "summary": "Customers using GPT-5.4 Scale Tier with US data residency experienced elevated rates of HTTP 503 (Service Unavailable) errors on API requests. Service has been restored, and the issue is resolved. Apologies for the disruption.",
+      "source_url": "https://status.openai.com/incidents/01M9VARJQ2DT0ARA9MM5PCSP4H",
+      "updated_at": "2026-12-14T22:29:51Z",
+      "topics": [
+        "api",
+        "models"
+      ],
+      "kind": "incident",
+      "status": "resolved"
+    },
+    {
       "id": "incident-01M9RNR3B60NGC52DM88NQ673R",
       "title": "Elevated error rates in ChatGPT, Codex",
       "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
