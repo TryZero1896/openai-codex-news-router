@@ -2,6 +2,18 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M9VE1PE09RNXST33PT0ZTXPT",
+      "title": "Delays opening and sharing files in ChatGPT",
+      "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+      "source_url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT",
+      "updated_at": "2026-12-16T05:50:03Z",
+      "topics": [
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "resolved"
+    },
+    {
       "id": "incident-01M9XP3AVEKE64AMNNWTR9T4TC",
       "title": "Some private plugin skills may not load in ChatGPT",
       "summary": "We’ve started rolling out a fix. Some users may still have trouble loading private plugin skills while the rollout continues. We’ll share another update as the rollout progresses.",
@@ -50,18 +62,6 @@
       ],
       "kind": "incident",
       "status": "resolved"
-    },
-    {
-      "id": "incident-01M9VE1PE09RNXST33PT0ZTXPT",
-      "title": "Delays opening and sharing files in ChatGPT",
-      "summary": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-      "source_url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT",
-      "updated_at": "2026-12-15T01:35:11Z",
-      "topics": [
-        "chatgpt"
-      ],
-      "kind": "incident",
-      "status": "monitoring"
     },
     {
       "id": "incident-01M9VARJQ2DT0ARA9MM5PCSP4H",
