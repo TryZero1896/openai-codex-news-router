@@ -2,6 +2,18 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01M9XP3AVEKE64AMNNWTR9T4TC",
+      "title": "Some private plugin skills may not load in ChatGPT",
+      "summary": "We’ve started rolling out a fix. Some users may still have trouble loading private plugin skills while the rollout continues. We’ll share another update as the rollout progresses.",
+      "source_url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
+      "updated_at": "2026-12-16T01:56:12Z",
+      "topics": [
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "active"
+    },
+    {
       "id": "codex-rust-v0.178.0",
       "title": "0.178.0",
       "summary": "## New Features\n\n- New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing your saved default. (#67276, #67370, #67380)\n- In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. (#67312, #67313, #67314, #67315)\n- Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. (#66826, #66867, #66941, #67294)\n- Choose a custom MCP footer from `/statusline` in local chats without enabling an experimental setting or restarting Codex. (#66774)\n- `/status` shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit. (#66752, #66772, #66783)\n- `codex exec --json` reports previously missing to",
@@ -13,18 +25,6 @@
       ],
       "kind": "release",
       "status": "published"
-    },
-    {
-      "id": "incident-01M9XP3AVEKE64AMNNWTR9T4TC",
-      "title": "Some private plugin skills may not load in ChatGPT",
-      "summary": "We are aware of an issue that may prevent ChatGPT from loading instructions for some private plugin skills, even when they appear installed. We have identified the root cause and are rolling out a fix. We will provide another update as the rollout progresses.",
-      "source_url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
-      "updated_at": "2026-12-15T20:25:28Z",
-      "topics": [
-        "chatgpt"
-      ],
-      "kind": "incident",
-      "status": "active"
     },
     {
       "id": "incident-01M9WHGEF3X6GW7EP189WBZ7A3",
