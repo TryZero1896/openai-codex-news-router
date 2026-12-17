@@ -2,6 +2,18 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01MA2FKGW2GF5JCKBP5WPB5PNC",
+      "title": "Elevated errors with ChatGPT conversations",
+      "summary": "Some ChatGPT responses may end early. We are monitoring recovery as error rates improve.",
+      "source_url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+      "updated_at": "2026-12-17T17:08:10Z",
+      "topics": [
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "monitoring"
+    },
+    {
       "id": "incident-01M9XP3AVEKE64AMNNWTR9T4TC",
       "title": "Some private plugin skills may not load in ChatGPT",
       "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
