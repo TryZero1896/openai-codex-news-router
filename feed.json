@@ -2,16 +2,29 @@
   "schema": 1,
   "events": [
     {
-      "id": "incident-01MA37A2APHTRAC9CNQQN6MNJP",
-      "title": "Issue creating new support requests",
-      "summary": "We’ve identified the issue preventing new support cases from being created and are working to restore service. Please continue to email [support@openai.com](mailto:support@openai.com) for assistance. Emails are being queued for processing, and response times may be longer than usual. If you’ve already emailed us, there’s no need to resend your request.",
-      "source_url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP",
-      "updated_at": "2026-12-18T00:31:50Z",
+      "id": "incident-01MA3JF2R6SXKN7GE5E1319J6Q",
+      "title": "Elevated errors with ChatGPT Work conversations",
+      "summary": "We identified an issue that caused some users to experience errors or timeouts during ChatGPT Work conversations.",
+      "source_url": "https://status.openai.com/incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
+      "updated_at": "2026-12-18T03:17:25Z",
       "topics": [
-        "work"
+        "work",
+        "chatgpt"
       ],
       "kind": "incident",
       "status": "active"
+    },
+    {
+      "id": "incident-01MA37A2APHTRAC9CNQQN6MNJP",
+      "title": "Issue creating new support requests",
+      "summary": "New support requests are being processed again. We continue to monitor service stability and investigate the impact on requests submitted during the disruption.\nResponse times may be longer than usual. We will provide further updates as more information becomes available.",
+      "source_url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP",
+      "updated_at": "2026-12-18T02:16:33Z",
+      "topics": [
+        "general"
+      ],
+      "kind": "incident",
+      "status": "monitoring"
     },
     {
       "id": "codex-rust-v0.179.0",
