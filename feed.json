@@ -4,14 +4,14 @@
     {
       "id": "incident-01MA37A2APHTRAC9CNQQN6MNJP",
       "title": "Issue creating new support requests",
-      "summary": "New support requests continue to be processed. We are working to identify and recover requests affected by the earlier disruption. Some customers may experience longer response times than usual. We will provide further updates as our recovery efforts progress.",
+      "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
       "source_url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP",
-      "updated_at": "2026-12-18T04:06:59Z",
+      "updated_at": "2026-12-18T11:08:05Z",
       "topics": [
-        "work"
+        "general"
       ],
       "kind": "incident",
-      "status": "monitoring"
+      "status": "resolved"
     },
     {
       "id": "incident-01MA3JF2R6SXKN7GE5E1319J6Q",
