@@ -2,6 +2,18 @@
   "schema": 1,
   "events": [
     {
+      "id": "incident-01MA4ZBEKATQ731FN6HPE08YQ9",
+      "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
+      "summary": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
+      "source_url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
+      "updated_at": "2026-12-18T16:21:52Z",
+      "topics": [
+        "chatgpt"
+      ],
+      "kind": "incident",
+      "status": "active"
+    },
+    {
       "id": "incident-01MA37A2APHTRAC9CNQQN6MNJP",
       "title": "Issue creating new support requests",
       "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
