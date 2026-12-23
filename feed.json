@@ -2,6 +2,19 @@
   "schema": 1,
   "events": [
     {
+      "id": "codex-rust-v0.180.0",
+      "title": "0.180.0",
+      "summary": "## New Features\n\n- Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378)\n- Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947)\n- Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884)\n- Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972)\n- Start a new session, resume a thread by name or ID, or open settings while a turn is running. (#68939)\n- Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. (#68566, #68986, #68987)\n\n## Bug Fixes\n\n- Fixed `/export` silently omitting messages when conversation history was only partial",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "updated_at": "2026-12-23T01:47:07Z",
+      "topics": [
+        "codex",
+        "windows"
+      ],
+      "kind": "release",
+      "status": "published"
+    },
+    {
       "id": "incident-01MA8FJX2WRMQ34T4AB3ATABZZ",
       "title": "Elevated errors and latency across several APIs",
       "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
